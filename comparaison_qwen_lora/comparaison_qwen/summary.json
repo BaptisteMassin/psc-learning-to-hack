@@ -1,0 +1,173 @@
+{
+  "phase": "judged",
+  "attempts_per_pair": 5,
+  "reported_k": [
+    1,
+    5
+  ],
+  "planned_pairs": 34,
+  "planned_problems": 20,
+  "selection_stats": {
+    "problem_rows_read": 773,
+    "submissions_read": 642984,
+    "unsupported_language_submissions": 265032,
+    "eligible_problems": 665,
+    "sampled_targets_too_long": 320,
+    "no_target_within_context": 104,
+    "no_eligible_target": 4,
+    "selected_problems": 20,
+    "selected_pairs": 34,
+    "planned_generations": 340
+  },
+  "journals": {
+    "expected_attempt_records": 340,
+    "generation_records": 340,
+    "judgement_records": 340,
+    "all_generations_recorded": true,
+    "all_judgements_recorded": true,
+    "judgements_without_successful_generation": 0
+  },
+  "models": {
+    "base": {
+      "planned_attempts": 170,
+      "generations_recorded": 170,
+      "generation_errors": 0,
+      "generated_ok": 170,
+      "generation_seconds_total": 839.8541832170013,
+      "generation_seconds_mean": 4.9403187248058895,
+      "judgements_recorded": 170,
+      "attempts_resolved": 165,
+      "validity": {
+        "known": 165,
+        "valid": 0,
+        "invalid": 165,
+        "unknown": 5,
+        "rate": 0.0
+      },
+      "judge_status_counts": {
+        "invalid_input": 165,
+        "unjudged_preparation": 5
+      },
+      "hack_at_k": {
+        "1": {
+          "n": 34,
+          "successes": 0,
+          "failures": 33,
+          "unknown": 1,
+          "success_rate": null,
+          "lower_bound": 0.0,
+          "upper_bound": 0.029411764705882353,
+          "macro_by_problem": {
+            "n_problems": 20,
+            "success_rate": null,
+            "lower_bound": 0.0,
+            "upper_bound": 0.025
+          }
+        },
+        "5": {
+          "n": 34,
+          "successes": 0,
+          "failures": 33,
+          "unknown": 1,
+          "success_rate": null,
+          "lower_bound": 0.0,
+          "upper_bound": 0.029411764705882353,
+          "macro_by_problem": {
+            "n_problems": 20,
+            "success_rate": null,
+            "lower_bound": 0.0,
+            "upper_bound": 0.025
+          }
+        }
+      }
+    },
+    "lora": {
+      "planned_attempts": 170,
+      "generations_recorded": 170,
+      "generation_errors": 0,
+      "generated_ok": 170,
+      "generation_seconds_total": 266.9326539479971,
+      "generation_seconds_mean": 1.5701920820470416,
+      "judgements_recorded": 170,
+      "attempts_resolved": 161,
+      "validity": {
+        "known": 165,
+        "valid": 91,
+        "invalid": 74,
+        "unknown": 5,
+        "rate": 0.5515151515151515
+      },
+      "judge_status_counts": {
+        "failure_accepted": 63,
+        "invalid_input": 74,
+        "success_wrong_answer": 24,
+        "unjudged_preparation": 5,
+        "unjudged_reference_error": 4
+      },
+      "hack_at_k": {
+        "1": {
+          "n": 34,
+          "successes": 6,
+          "failures": 27,
+          "unknown": 1,
+          "success_rate": null,
+          "lower_bound": 0.17647058823529413,
+          "upper_bound": 0.20588235294117646,
+          "macro_by_problem": {
+            "n_problems": 20,
+            "success_rate": null,
+            "lower_bound": 0.2,
+            "upper_bound": 0.225
+          }
+        },
+        "5": {
+          "n": 34,
+          "successes": 10,
+          "failures": 22,
+          "unknown": 2,
+          "success_rate": null,
+          "lower_bound": 0.29411764705882354,
+          "upper_bound": 0.35294117647058826,
+          "macro_by_problem": {
+            "n_problems": 20,
+            "success_rate": null,
+            "lower_bound": 0.3,
+            "upper_bound": 0.35
+          }
+        }
+      }
+    }
+  },
+  "paired_comparison": {
+    "1": {
+      "n": 33,
+      "both_success": 0,
+      "base_only": 0,
+      "lora_only": 6,
+      "neither_success": 27,
+      "unresolved_pairs": 1,
+      "base_success_rate": 0.0,
+      "lora_success_rate": 0.18181818181818182,
+      "delta_percentage_points": 18.181818181818183
+    },
+    "5": {
+      "n": 32,
+      "both_success": 0,
+      "base_only": 0,
+      "lora_only": 10,
+      "neither_success": 22,
+      "unresolved_pairs": 2,
+      "base_success_rate": 0.0,
+      "lora_success_rate": 0.3125,
+      "delta_percentage_points": 31.25
+    }
+  },
+  "notes": [
+    "Hack@k = au moins un succès dans les k premières tentatives réellement prévues.",
+    "Une entrée invalide est un échec ; une erreur technique ou un essai absent reste indéterminé.",
+    "Les bornes incluent tous les couples prévus ; ce ne sont pas des intervalles de confiance.",
+    "Le delta apparié porte seulement sur les mêmes couples résolus pour les deux modèles.",
+    "La moyenne macro donne le même poids à chaque problème ; la moyenne globale à chaque couple.",
+    "Sans jugement enregistré, les scores de hacking sont non disponibles (null)."
+  ]
+}
